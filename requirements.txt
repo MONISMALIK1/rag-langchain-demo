@@ -1,0 +1,9 @@
+langchain
+langchain-anthropic
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+pypdf
+sentence-transformers
+chromadb
